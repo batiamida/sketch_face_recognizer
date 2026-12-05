@@ -1,0 +1,6 @@
+openvino
+insightface
+onnxruntime
+faiss-cpu
+opencv-python
+pydantic-settings
